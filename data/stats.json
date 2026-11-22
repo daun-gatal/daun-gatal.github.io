@@ -1,13 +1,12 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-22",
  "contributions": 2068,
  "commits": 1328,
  "prs_opened": 262,
  "prs_merged": 257,
  "longest_streak": 20,
- "active_days": 164,
+ "active_days": 163,
  "calendar": [
-  "0000001",
   "1100001",
   "2122001",
   "1100111",
@@ -59,12 +58,13 @@
   "3210001",
   "1222132",
   "4321022",
-  "3121100"
+  "3121100",
+  "0"
  ],
  "months": [
   {
    "month": "2025-11",
-   "count": 30
+   "count": 28
   },
   {
    "month": "2025-12",
@@ -468,6 +468,10 @@
    },
    {
     "label": "21 Nov",
+    "count": 0
+   },
+   {
+    "label": "22 Nov",
     "count": 0
    }
   ]
