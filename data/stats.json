@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01",
- "contributions": 2055,
- "commits": 1318,
- "prs_opened": 262,
- "prs_merged": 257,
+ "updated": "2026-12-02",
+ "contributions": 2073,
+ "commits": 1333,
+ "prs_opened": 264,
+ "prs_merged": 259,
  "longest_streak": 20,
- "active_days": 161,
+ "active_days": 162,
  "calendar": [
   "2122001",
   "1100111",
@@ -59,7 +59,7 @@
   "4321022",
   "3121100",
   "0000000",
-  "100"
+  "1001"
  ],
  "months": [
   {
@@ -112,19 +112,19 @@
   },
   {
    "month": "2026-11",
-   "count": 416
+   "count": 423
   },
   {
    "month": "2026-12",
-   "count": 0
+   "count": 11
   }
  ],
  "chouse": {
   "stars": 70,
   "forks": 13,
   "created": "2026-01-11",
-  "releases": 94,
-  "latest": "v3.18.1",
+  "releases": 95,
+  "latest": "v3.18.2",
   "release_dates": [
    "2026-01-11",
    "2026-01-11",
@@ -219,7 +219,8 @@
    "2026-11-11",
    "2026-11-15",
    "2026-11-15",
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-02"
   ],
   "release_tags": [
    "v2.3.0",
@@ -315,9 +316,10 @@
    "v3.17.2",
    "v3.18.0",
    "cli-v1.4.0",
-   "v3.18.1"
+   "v3.18.1",
+   "v3.18.2"
   ],
-  "contributors": 6,
+  "contributors": 7,
   "star_history": [
    {
     "month": "2026-01",
@@ -516,6 +518,10 @@
    },
    {
     "label": "1 Dec",
+    "count": 0
+   },
+   {
+    "label": "2 Dec",
     "count": 0
    }
   ]
