@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-19",
- "contributions": 2141,
- "commits": 1312,
+ "updated": "2026-12-20",
+ "contributions": 2149,
+ "commits": 1314,
  "prs_opened": 267,
  "prs_merged": 262,
  "longest_streak": 20,
- "active_days": 164,
+ "active_days": 160,
  "calendar": [
-  "1111100",
   "1011100",
   "1101104",
   "3211112",
@@ -59,12 +58,13 @@
   "0000000",
   "1001100",
   "0123101",
-  "1031121"
+  "1031121",
+  "1"
  ],
  "months": [
   {
    "month": "2025-12",
-   "count": 60
+   "count": 39
   },
   {
    "month": "2026-01",
@@ -112,12 +112,12 @@
   },
   {
    "month": "2026-12",
-   "count": 168
+   "count": 176
   }
  ],
  "chouse": {
   "stars": 71,
-  "forks": 13,
+  "forks": 12,
   "created": "2026-01-11",
   "releases": 95,
   "latest": "v3.18.2",
