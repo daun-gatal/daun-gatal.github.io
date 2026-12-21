@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20",
- "contributions": 2149,
- "commits": 1314,
- "prs_opened": 267,
- "prs_merged": 262,
+ "updated": "2026-12-21",
+ "contributions": 2139,
+ "commits": 1295,
+ "prs_opened": 269,
+ "prs_merged": 264,
  "longest_streak": 20,
- "active_days": 160,
+ "active_days": 161,
  "calendar": [
   "1011100",
   "1101104",
@@ -59,7 +59,7 @@
   "1001100",
   "0123101",
   "1031121",
-  "1"
+  "11"
  ],
  "months": [
   {
@@ -112,7 +112,7 @@
   },
   {
    "month": "2026-12",
-   "count": 176
+   "count": 187
   }
  ],
  "chouse": {
@@ -401,10 +401,6 @@
   "buckets_unit": "week",
   "buckets": [
    {
-    "label": "31 Aug",
-    "count": 0
-   },
-   {
     "label": "07 Sep",
     "count": 0
    },
@@ -462,6 +458,10 @@
    },
    {
     "label": "14 Dec",
+    "count": 0
+   },
+   {
+    "label": "21 Dec",
     "count": 0
    }
   ]
